@@ -1,0 +1,2 @@
+name,protein_length,designs,cai,gc,gc_deviation,duplicate_kmer_rate,duplicate_kmers,total_kmers,max_homopolymer,forbidden_motifs,beam_width,pareto_front_size,elapsed_seconds
+GFP,238,3,0.993975,0.492997,0.007003,0.05516266,39,707,5,0,64,11,0.103

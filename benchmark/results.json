@@ -1,0 +1,429 @@
+[
+  {
+    "name": "GFP",
+    "protein_length": 238,
+    "codonweave": {
+      "valid": true,
+      "cai": 0.993975,
+      "gc": 0.492997,
+      "gc_deviation": 0.007003,
+      "duplicate_kmer_rate": 0.05516266,
+      "duplicate_kmers": 39,
+      "max_homopolymer": 5,
+      "forbidden_occurrences": 0,
+      "pareto": true,
+      "min_pairwise_hamming": 4,
+      "designs": 5,
+      "beam_width": 256,
+      "pareto_front_size": 7,
+      "candidates_evaluated": 190539,
+      "elapsed_seconds": 0.4066
+    },
+    "naive": {
+      "valid": false,
+      "cai": 1.0,
+      "gc": 0.485994,
+      "duplicate_kmer_rate": 0.05799151,
+      "duplicate_kmers": 41,
+      "max_homopolymer": 8,
+      "forbidden_occurrences": 8,
+      "forbidden_motifs": {
+        "NdeI": 2,
+        "poly_T_6": 5,
+        "NcoI": 1
+      },
+      "errors": [
+        "homopolymer run 8 exceeds limit 5",
+        "forbidden motifs present: NcoI, NdeI, poly_T_6"
+      ]
+    },
+    "random": {
+      "samples": 200,
+      "seed": 20261229,
+      "valid_fraction": 0.0,
+      "mean_cai": 0.590937,
+      "mean_gc": 0.451982,
+      "mean_duplicate_kmer_rate": 0.00920085,
+      "mean_forbidden_occurrences": 8.445,
+      "best_valid": null
+    }
+  },
+  {
+    "name": "TEM1",
+    "protein_length": 286,
+    "codonweave": {
+      "valid": true,
+      "cai": 0.992402,
+      "gc": 0.578089,
+      "gc_deviation": 0.078089,
+      "duplicate_kmer_rate": 0.03290247,
+      "duplicate_kmers": 28,
+      "max_homopolymer": 5,
+      "forbidden_occurrences": 0,
+      "pareto": true,
+      "min_pairwise_hamming": 5,
+      "designs": 5,
+      "beam_width": 256,
+      "pareto_front_size": 20,
+      "candidates_evaluated": 262781,
+      "elapsed_seconds": 0.6053
+    },
+    "naive": {
+      "valid": false,
+      "cai": 1.0,
+      "gc": 0.594406,
+      "duplicate_kmer_rate": 0.039953,
+      "duplicate_kmers": 34,
+      "max_homopolymer": 6,
+      "forbidden_occurrences": 3,
+      "forbidden_motifs": {
+        "poly_T_6": 1,
+        "HindIII": 1,
+        "NcoI": 1
+      },
+      "errors": [
+        "homopolymer run 6 exceeds limit 5",
+        "forbidden motifs present: HindIII, NcoI, poly_T_6"
+      ]
+    },
+    "random": {
+      "samples": 200,
+      "seed": 20261229,
+      "valid_fraction": 0.01,
+      "mean_cai": 0.537712,
+      "mean_gc": 0.51204,
+      "mean_duplicate_kmer_rate": 0.00621622,
+      "mean_forbidden_occurrences": 5.49,
+      "best_valid": {
+        "valid": true,
+        "cai": 0.547057,
+        "gc": 0.525641,
+        "duplicate_kmer_rate": 0.00470035,
+        "duplicate_kmers": 4,
+        "max_homopolymer": 5,
+        "forbidden_occurrences": 0,
+        "forbidden_motifs": {},
+        "errors": []
+      }
+    }
+  },
+  {
+    "name": "INS",
+    "protein_length": 110,
+    "codonweave": {
+      "valid": true,
+      "cai": 0.960241,
+      "gc": 0.615152,
+      "gc_deviation": 0.115152,
+      "duplicate_kmer_rate": 0.06501548,
+      "duplicate_kmers": 21,
+      "max_homopolymer": 5,
+      "forbidden_occurrences": 0,
+      "pareto": true,
+      "min_pairwise_hamming": 2,
+      "designs": 5,
+      "beam_width": 256,
+      "pareto_front_size": 59,
+      "candidates_evaluated": 100137,
+      "elapsed_seconds": 0.2194
+    },
+    "naive": {
+      "valid": false,
+      "cai": 1.0,
+      "gc": 0.648485,
+      "duplicate_kmer_rate": 0.08359133,
+      "duplicate_kmers": 27,
+      "max_homopolymer": 7,
+      "forbidden_occurrences": 7,
+      "forbidden_motifs": {
+        "BamHI": 1,
+        "poly_T_6": 2,
+        "BglII": 1,
+        "PstI": 3
+      },
+      "errors": [
+        "homopolymer run 7 exceeds limit 5",
+        "forbidden motifs present: BamHI, BglII, PstI, poly_T_6"
+      ]
+    },
+    "random": {
+      "samples": 200,
+      "seed": 20261229,
+      "valid_fraction": 0.01,
+      "mean_cai": 0.526685,
+      "mean_gc": 0.530652,
+      "mean_duplicate_kmer_rate": 0.00450465,
+      "mean_forbidden_occurrences": 4.095,
+      "best_valid": {
+        "valid": true,
+        "cai": 0.570714,
+        "gc": 0.527273,
+        "duplicate_kmer_rate": 0.0,
+        "duplicate_kmers": 0,
+        "max_homopolymer": 5,
+        "forbidden_occurrences": 0,
+        "forbidden_motifs": {},
+        "errors": []
+      }
+    }
+  },
+  {
+    "name": "TRX",
+    "protein_length": 109,
+    "codonweave": {
+      "valid": true,
+      "cai": 1.0,
+      "gc": 0.525994,
+      "gc_deviation": 0.025994,
+      "duplicate_kmer_rate": 0.015625,
+      "duplicate_kmers": 5,
+      "max_homopolymer": 5,
+      "forbidden_occurrences": 0,
+      "pareto": true,
+      "min_pairwise_hamming": 2,
+      "designs": 5,
+      "beam_width": 256,
+      "pareto_front_size": 40,
+      "candidates_evaluated": 89339,
+      "elapsed_seconds": 0.1917
+    },
+    "naive": {
+      "valid": true,
+      "cai": 1.0,
+      "gc": 0.525994,
+      "duplicate_kmer_rate": 0.015625,
+      "duplicate_kmers": 5,
+      "max_homopolymer": 5,
+      "forbidden_occurrences": 0,
+      "forbidden_motifs": {},
+      "errors": []
+    },
+    "random": {
+      "samples": 200,
+      "seed": 20261229,
+      "valid_fraction": 0.22,
+      "mean_cai": 0.562094,
+      "mean_gc": 0.474694,
+      "mean_duplicate_kmer_rate": 0.00145313,
+      "mean_forbidden_occurrences": 1.45,
+      "best_valid": {
+        "valid": true,
+        "cai": 0.622362,
+        "gc": 0.489297,
+        "duplicate_kmer_rate": 0.003125,
+        "duplicate_kmers": 1,
+        "max_homopolymer": 5,
+        "forbidden_occurrences": 0,
+        "forbidden_motifs": {},
+        "errors": []
+      }
+    }
+  },
+  {
+    "name": "RECA",
+    "protein_length": 353,
+    "codonweave": {
+      "valid": true,
+      "cai": 0.986906,
+      "gc": 0.547686,
+      "gc_deviation": 0.047686,
+      "duplicate_kmer_rate": 0.07794677,
+      "duplicate_kmers": 82,
+      "max_homopolymer": 5,
+      "forbidden_occurrences": 0,
+      "pareto": true,
+      "min_pairwise_hamming": 6,
+      "designs": 4,
+      "beam_width": 256,
+      "pareto_front_size": 19,
+      "candidates_evaluated": 308565,
+      "elapsed_seconds": 0.7911
+    },
+    "naive": {
+      "valid": false,
+      "cai": 1.0,
+      "gc": 0.551464,
+      "duplicate_kmer_rate": 0.09885932,
+      "duplicate_kmers": 104,
+      "max_homopolymer": 8,
+      "forbidden_occurrences": 7,
+      "forbidden_motifs": {
+        "PstI": 1,
+        "BamHI": 1,
+        "NdeI": 1,
+        "poly_A_6": 4
+      },
+      "errors": [
+        "homopolymer run 8 exceeds limit 5",
+        "forbidden motifs present: BamHI, NdeI, PstI, poly_A_6"
+      ]
+    },
+    "random": {
+      "samples": 200,
+      "seed": 20261229,
+      "valid_fraction": 0.0,
+      "mean_cai": 0.560514,
+      "mean_gc": 0.488546,
+      "mean_duplicate_kmer_rate": 0.01287072,
+      "mean_forbidden_occurrences": 10.11,
+      "best_valid": null
+    }
+  },
+  {
+    "name": "GROEL",
+    "protein_length": 548,
+    "codonweave": {
+      "valid": true,
+      "cai": 0.983488,
+      "gc": 0.577251,
+      "gc_deviation": 0.077251,
+      "duplicate_kmer_rate": 0.14966402,
+      "duplicate_kmers": 245,
+      "max_homopolymer": 5,
+      "forbidden_occurrences": 0,
+      "pareto": true,
+      "min_pairwise_hamming": 9,
+      "designs": 2,
+      "beam_width": 256,
+      "pareto_front_size": 11,
+      "candidates_evaluated": 483049,
+      "elapsed_seconds": 2.3236
+    },
+    "naive": {
+      "valid": false,
+      "cai": 1.0,
+      "gc": 0.589416,
+      "duplicate_kmer_rate": 0.17715333,
+      "duplicate_kmers": 290,
+      "max_homopolymer": 8,
+      "forbidden_occurrences": 14,
+      "forbidden_motifs": {
+        "HindIII": 1,
+        "PstI": 4,
+        "poly_A_6": 5,
+        "BglII": 1,
+        "MluI": 2,
+        "BamHI": 1
+      },
+      "errors": [
+        "homopolymer run 8 exceeds limit 5",
+        "forbidden motifs present: BamHI, BglII, HindIII, MluI, PstI, poly_A_6"
+      ]
+    },
+    "random": {
+      "samples": 200,
+      "seed": 20261229,
+      "valid_fraction": 0.0,
+      "mean_cai": 0.565372,
+      "mean_gc": 0.515988,
+      "mean_duplicate_kmer_rate": 0.02075748,
+      "mean_forbidden_occurrences": 19.41,
+      "best_valid": null
+    }
+  },
+  {
+    "name": "HSA",
+    "protein_length": 609,
+    "codonweave": {
+      "valid": true,
+      "cai": 0.984351,
+      "gc": 0.524904,
+      "gc_deviation": 0.024904,
+      "duplicate_kmer_rate": 0.13296703,
+      "duplicate_kmers": 242,
+      "max_homopolymer": 5,
+      "forbidden_occurrences": 0,
+      "pareto": true,
+      "min_pairwise_hamming": 10,
+      "designs": 2,
+      "beam_width": 256,
+      "pareto_front_size": 62,
+      "candidates_evaluated": 517293,
+      "elapsed_seconds": 2.5048
+    },
+    "naive": {
+      "valid": false,
+      "cai": 1.0,
+      "gc": 0.525999,
+      "duplicate_kmer_rate": 0.14010989,
+      "duplicate_kmers": 255,
+      "max_homopolymer": 6,
+      "forbidden_occurrences": 13,
+      "forbidden_motifs": {
+        "BglII": 1,
+        "PstI": 3,
+        "poly_A_6": 6,
+        "poly_T_6": 1,
+        "NcoI": 1,
+        "BamHI": 1
+      },
+      "errors": [
+        "homopolymer run 6 exceeds limit 5",
+        "forbidden motifs present: BamHI, BglII, NcoI, PstI, poly_A_6, poly_T_6"
+      ]
+    },
+    "random": {
+      "samples": 200,
+      "seed": 20261229,
+      "valid_fraction": 0.0,
+      "mean_cai": 0.57518,
+      "mean_gc": 0.474841,
+      "mean_duplicate_kmer_rate": 0.02221978,
+      "mean_forbidden_occurrences": 15.745,
+      "best_valid": null
+    }
+  },
+  {
+    "name": "LACZ",
+    "protein_length": 1024,
+    "codonweave": {
+      "valid": true,
+      "cai": 0.991498,
+      "gc": 0.58724,
+      "gc_deviation": 0.08724,
+      "duplicate_kmer_rate": 0.15106036,
+      "duplicate_kmers": 463,
+      "max_homopolymer": 5,
+      "forbidden_occurrences": 0,
+      "pareto": true,
+      "min_pairwise_hamming": null,
+      "designs": 1,
+      "beam_width": 256,
+      "pareto_front_size": 19,
+      "candidates_evaluated": 907981,
+      "elapsed_seconds": 4.5783
+    },
+    "naive": {
+      "valid": false,
+      "cai": 1.0,
+      "gc": 0.597982,
+      "duplicate_kmer_rate": 0.16639478,
+      "duplicate_kmers": 510,
+      "max_homopolymer": 6,
+      "forbidden_occurrences": 16,
+      "forbidden_motifs": {
+        "PstI": 5,
+        "NcoI": 3,
+        "MluI": 3,
+        "BamHI": 1,
+        "poly_A_6": 2,
+        "poly_T_6": 1,
+        "NdeI": 1
+      },
+      "errors": [
+        "homopolymer run 6 exceeds limit 5",
+        "forbidden motifs present: BamHI, MluI, NcoI, NdeI, PstI, poly_A_6, poly_T_6"
+      ]
+    },
+    "random": {
+      "samples": 200,
+      "seed": 20261229,
+      "valid_fraction": 0.0,
+      "mean_cai": 0.564914,
+      "mean_gc": 0.515742,
+      "mean_duplicate_kmer_rate": 0.02739315,
+      "mean_forbidden_occurrences": 23.22,
+      "best_valid": null
+    }
+  }
+]
